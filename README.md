@@ -66,6 +66,7 @@ Civic Tech is the use of technology to empower citizens, improve government serv
 - [Civic Information API (Google)](https://developers.google.com/civic-information) – Provides information on polling places, political representatives, and more.
 - [EveryPolitician](https://everypolitician.org/) – Open data on national politicians from every country.
 - [USCIS Civics Test & U.S. Officials Dataset](https://github.com/ByKite/uscis-civics-test-dataset) – Open CC0-1.0 dataset combining live U.S. federal, state, D.C., and 119th Congress officeholders, 33,791 Census ZCTA5-to-congressional-district mappings, and the 2025/2008 USCIS naturalization civics banks.
+- [FMCSA Carrier OOS & Chameleon Dataset (50 States)](https://github.com/StoicEnso/fmcsa-carrier-oos-chameleon-dataset) - Open CC BY 4.0 state-level aggregate CSV from a curated cohort of 151 U.S. FMCSA motor carrier snapshots across 50 states, reporting 24-month vehicle and driver out-of-service inspection rates and deterministic shared-contact flags.
 
 ## Communities & Organizations
 
